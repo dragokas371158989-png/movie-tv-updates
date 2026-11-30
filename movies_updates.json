@@ -1,5 +1,5 @@
 {
-  "version": 171,
+  "version": 172,
   "movies": [
     {
       "id": 7421892,
@@ -3761,6 +3761,24 @@
       ]
     },
     {
+      "id": 8406492,
+      "ru": "La venganza del Charro Negro",
+      "en": "La venganza del Charro Negro",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 7.0,
+      "poster": "https://image.tmdb.org/t/p/w342/in3F0moyJ5EDpwRmXRFV9UVac1B.jpg",
+      "genres": [
+        "мультфильм",
+        "фэнтези",
+        "семейный",
+        "ужасы"
+      ]
+    },
+    {
       "id": 8381078,
       "ru": "Любовь твоей жизни",
       "en": "Love of Your Life",
@@ -5999,6 +6017,22 @@
       "genres": [
         "комедия",
         "семейный"
+      ]
+    },
+    {
+      "id": 8078446,
+      "ru": "Жестокая ночь 2",
+      "en": "Violent Night 2",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 5.8,
+      "poster": "https://image.tmdb.org/t/p/w342/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+      "genres": [
+        "боевик",
+        "комедия"
       ]
     },
     {
@@ -9871,6 +9905,22 @@
         "ужасы",
         "фэнтези",
         "детектив"
+      ]
+    },
+    {
+      "id": 8224377,
+      "ru": "Гарри Поттер",
+      "en": "Harry Potter",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/lKvPhl9vrsRhBPLI5MukuXDpWbt.jpg",
+      "genres": [
+        "НФ и Фэнтези",
+        "Боевик и Приключения"
       ]
     },
     {
