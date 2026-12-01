@@ -1,5 +1,5 @@
 {
-  "version": 172,
+  "version": 173,
   "movies": [
     {
       "id": 7421892,
@@ -4749,6 +4749,23 @@
       "poster": "https://image.tmdb.org/t/p/w342/9Bu1PW2R1XayqRqnl0aDOgMcrdS.jpg",
       "genres": [
         "комедия",
+        "криминал"
+      ]
+    },
+    {
+      "id": 8294607,
+      "ru": "Тринити",
+      "en": "Trinity",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 6.625,
+      "poster": "https://image.tmdb.org/t/p/w342/irlqDgtCvxm3miV82QXQNmpJNDr.jpg",
+      "genres": [
+        "драма",
+        "Война и Политика",
         "криминал"
       ]
     },
