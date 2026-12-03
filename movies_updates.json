@@ -1,5 +1,5 @@
 {
-  "version": 173,
+  "version": 174,
   "movies": [
     {
       "id": 7421892,
@@ -3121,6 +3121,23 @@
       ]
     },
     {
+      "id": 8588626,
+      "ru": "Бесконечные праздники",
+      "en": "In a Holidaze",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 7.278,
+      "poster": "https://image.tmdb.org/t/p/w342/5JTINJfOllvWTaZuKDiv5wTqroj.jpg",
+      "genres": [
+        "мелодрама",
+        "комедия",
+        "фэнтези"
+      ]
+    },
+    {
       "id": 8323411,
       "ru": "Вампир Лестат",
       "en": "The Vampire Lestat",
@@ -5821,6 +5838,24 @@
       ]
     },
     {
+      "id": 8137888,
+      "ru": "Человек с мешком",
+      "en": "The Man with the Bag",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 5.95,
+      "poster": "https://image.tmdb.org/t/p/w342/itRKWhsGUHtzqZYBN0Jsz764vo0.jpg",
+      "genres": [
+        "семейный",
+        "комедия",
+        "боевик",
+        "фэнтези"
+      ]
+    },
+    {
       "id": 8365884,
       "ru": "Позвоните моему агенту! Фильм",
       "en": "Dix Pour Cent ! Le Film",
@@ -7278,6 +7313,21 @@
       ]
     },
     {
+      "id": 8853326,
+      "ru": "На ход ноги",
+      "en": "На ход ноги",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/a2tlL5zKEEUj46VfFadyjAZmjUo.jpg",
+      "genres": [
+        "комедия"
+      ]
+    },
+    {
       "id": 8776601,
       "ru": "Пранкер",
       "en": "Пранкер",
@@ -7624,6 +7674,22 @@
         "мультфильм",
         "приключения",
         "семейный"
+      ]
+    },
+    {
+      "id": 8661859,
+      "ru": "Три богатыря и гуси-лебеди",
+      "en": "Три богатыря и гуси-лебеди",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/tAASJki2vevkZI0CgXhtuNrPZpG.jpg",
+      "genres": [
+        "мультфильм",
+        "приключения"
       ]
     },
     {
@@ -8180,6 +8246,21 @@
       ]
     },
     {
+      "id": 8523433,
+      "ru": "Времена любви",
+      "en": "Времена любви",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/koTcOioRiW0ltQxFufvXHpAHHDh.jpg",
+      "genres": [
+        "драма"
+      ]
+    },
+    {
       "id": 8523426,
       "ru": "Соавторы",
       "en": "Соавторы",
@@ -8643,6 +8724,23 @@
       "poster": "https://image.tmdb.org/t/p/w342/grJZ7nbjgzc8DhfnWvwjCvLKpIf.jpg",
       "genres": [
         "семейный"
+      ]
+    },
+    {
+      "id": 8391239,
+      "ru": "Дебют",
+      "en": "The Debut",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/sNPTOTcZIN8AKX5Xr7yfpaocYLw.jpg",
+      "genres": [
+        "музыка",
+        "комедия",
+        "драма"
       ]
     },
     {
@@ -10435,6 +10533,21 @@
       ]
     },
     {
+      "id": 7634091,
+      "ru": "Родная кровь",
+      "en": "Родная кровь",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/yAvdwxh1IQ7Wu5erqOuEzFhOibm.jpg",
+      "genres": [
+        "ужасы"
+      ]
+    },
+    {
       "id": 7445466,
       "ru": "Придурки",
       "en": "Idiots",
@@ -11248,6 +11361,22 @@
         "криминал",
         "Боевик и Приключения",
         "детектив"
+      ]
+    },
+    {
+      "id": 8130853,
+      "ru": "Плохая обезьяна",
+      "en": "Bad Monkey",
+      "year": "2024",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.198,
+      "poster": "https://image.tmdb.org/t/p/w342/AeaUSziGIx5Yu1FSCegrX53RRqR.jpg",
+      "genres": [
+        "комедия",
+        "криминал"
       ]
     },
     {
@@ -15261,6 +15390,24 @@
       "genres": [
         "криминал",
         "драма"
+      ]
+    },
+    {
+      "id": 7000129,
+      "ru": "Унесённые призраками",
+      "en": "千と千尋の神隠し",
+      "year": "2002",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 8.5,
+      "poster": "https://image.tmdb.org/t/p/w342/txaVo4whnSduKuczZiJexhLDVQC.jpg",
+      "genres": [
+        "мультфильм",
+        "семейный",
+        "фэнтези",
+        "приключения"
       ]
     },
     {
