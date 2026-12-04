@@ -1,5 +1,5 @@
 {
-  "version": 174,
+  "version": 175,
   "movies": [
     {
       "id": 7421892,
@@ -835,6 +835,21 @@
       "studio": "",
       "rating": 9.0,
       "poster": "https://image.tmdb.org/t/p/w342/pRPDAGXmoUnWlRj34BHQ1Gt05ai.jpg",
+      "genres": [
+        "драма"
+      ]
+    },
+    {
+      "id": 8292044,
+      "ru": "不为人知的故事",
+      "en": "不为人知的故事",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 9.0,
+      "poster": "https://image.tmdb.org/t/p/w342/1oKugvOeI1T4qtAFs737n7n5uRj.jpg",
       "genres": [
         "драма"
       ]
@@ -5689,6 +5704,22 @@
       ]
     },
     {
+      "id": 8379537,
+      "ru": "Галеристка",
+      "en": "The Gallerist",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 6.0,
+      "poster": "https://image.tmdb.org/t/p/w342/66DoppBq7SQTAxCT1BBFdmbMtMM.jpg",
+      "genres": [
+        "комедия",
+        "драма"
+      ]
+    },
+    {
       "id": 8304517,
       "ru": "Pembantaian Dukun Santet",
       "en": "Pembantaian Dukun Santet",
@@ -6543,6 +6574,21 @@
       "genres": [
         "мультфильм",
         "комедия"
+      ]
+    },
+    {
+      "id": 8288672,
+      "ru": "Гордость и предубеждение",
+      "en": "Pride and Prejudice",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 5.3,
+      "poster": "https://image.tmdb.org/t/p/w342/bAzQRCq61tQcuzGaUB8GcAjkvhO.jpg",
+      "genres": [
+        "драма"
       ]
     },
     {
@@ -7643,6 +7689,21 @@
       ]
     },
     {
+      "id": 8667828,
+      "ru": "БАСТА. Начало игры",
+      "en": "БАСТА. Начало игры",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/xtTJgsqbcU5atlF40uHGZYyD7Zk.jpg",
+      "genres": [
+        "драма"
+      ]
+    },
+    {
       "id": 8664119,
       "ru": "Малыш-каратист",
       "en": "Малыш-каратист",
@@ -7996,6 +8057,21 @@
       "poster": "https://image.tmdb.org/t/p/w342/fWjZWs6nd7urk7zfQBj4xmCGKAC.jpg",
       "genres": [
         "драма"
+      ]
+    },
+    {
+      "id": 8584720,
+      "ru": "Recep İvedik 8: Veresiye",
+      "en": "Recep İvedik 8: Veresiye",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/mpdCEMQwFn9Oq5sjix5EMc4mZQf.jpg",
+      "genres": [
+        "комедия"
       ]
     },
     {
@@ -13736,6 +13812,22 @@
       ]
     },
     {
+      "id": 8060574,
+      "ru": "Острые козырьки",
+      "en": "Peaky Blinders",
+      "year": "2013",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 8.521,
+      "poster": "https://image.tmdb.org/t/p/w342/pVJzfWgb3sHN29hLaiI5jmBN9vx.jpg",
+      "genres": [
+        "драма",
+        "криминал"
+      ]
+    },
+    {
       "id": 8044217,
       "ru": "Викинги",
       "en": "Vikings",
@@ -15752,6 +15844,21 @@
         "мультфильм",
         "комедия",
         "НФ и Фэнтези"
+      ]
+    },
+    {
+      "id": 8000688,
+      "ru": "Западное крыло",
+      "en": "The West Wing",
+      "year": "1999",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 8.262,
+      "poster": "https://image.tmdb.org/t/p/w342/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg",
+      "genres": [
+        "драма"
       ]
     },
     {
