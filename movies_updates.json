@@ -1,5 +1,5 @@
 {
-  "version": 175,
+  "version": 176,
   "movies": [
     {
       "id": 7421892,
@@ -1773,6 +1773,24 @@
       "poster": "https://image.tmdb.org/t/p/w342/ctDqarHjLlrKhKx1j7N4rF746qQ.jpg",
       "genres": [
         "драма"
+      ]
+    },
+    {
+      "id": 8402181,
+      "ru": "சீன்",
+      "en": "சீன்",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 8.1,
+      "poster": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "genres": [
+        "комедия",
+        "мелодрама",
+        "криминал",
+        "боевик"
       ]
     },
     {
@@ -12241,6 +12259,23 @@
       ]
     },
     {
+      "id": 8157061,
+      "ru": "Час дьявола",
+      "en": "The Devil's Hour",
+      "year": "2022",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.2,
+      "poster": "https://image.tmdb.org/t/p/w342/mqfjQOmgnuR2o4leyEL1WhWsopN.jpg",
+      "genres": [
+        "детектив",
+        "криминал",
+        "драма"
+      ]
+    },
+    {
       "id": 8154770,
       "ru": "你好，星期六",
       "en": "你好，星期六",
@@ -14093,6 +14128,21 @@
         "мультфильм",
         "Боевик и Приключения",
         "НФ и Фэнтези"
+      ]
+    },
+    {
+      "id": 8039793,
+      "ru": "Вызовите акушерку",
+      "en": "Call the Midwife",
+      "year": "2012",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.58,
+      "poster": "https://image.tmdb.org/t/p/w342/nOOSJkL6e5eRJmAGP7kcmfoy9cm.jpg",
+      "genres": [
+        "драма"
       ]
     },
     {
@@ -16368,6 +16418,22 @@
       "genres": [
         "мультфильм",
         "комедия"
+      ]
+    },
+    {
+      "id": 7000771,
+      "ru": "Один дома",
+      "en": "Home Alone",
+      "year": "1990",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 7.477,
+      "poster": "https://image.tmdb.org/t/p/w342/yeS4fjFnTm6jBRiU6zSzFZ8t9W5.jpg",
+      "genres": [
+        "комедия",
+        "семейный"
       ]
     },
     {
