@@ -1,5 +1,5 @@
 {
-  "version": 176,
+  "version": 177,
   "movies": [
     {
       "id": 7421892,
@@ -3121,6 +3121,21 @@
       ]
     },
     {
+      "id": 8301248,
+      "ru": "2 Aile Arasında",
+      "en": "2 Aile Arasında",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 7.3,
+      "poster": "https://image.tmdb.org/t/p/w342/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+      "genres": [
+        "комедия"
+      ]
+    },
+    {
       "id": 8285322,
       "ru": "Вглубь",
       "en": "Below",
@@ -3133,6 +3148,22 @@
       "poster": "https://image.tmdb.org/t/p/w342/ccAzLrruF3UaXjZUEjyfn7FSxCe.jpg",
       "genres": [
         "детектив"
+      ]
+    },
+    {
+      "id": 8258862,
+      "ru": "신의 구슬",
+      "en": "신의 구슬",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.3,
+      "poster": "https://image.tmdb.org/t/p/w342/tBuaSpNvlRcHXbL5GonERovEFxR.jpg",
+      "genres": [
+        "драма",
+        "Боевик и Приключения"
       ]
     },
     {
@@ -7307,6 +7338,22 @@
       "poster": "https://image.tmdb.org/t/p/w342/xwzLNsGMh1yDRGOGH58ftPWmfzq.jpg",
       "genres": [
         "мелодрама",
+        "драма"
+      ]
+    },
+    {
+      "id": 8302987,
+      "ru": "기프트",
+      "en": "기프트",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 2.0,
+      "poster": "https://image.tmdb.org/t/p/w342/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
+      "genres": [
+        "НФ и Фэнтези",
         "драма"
       ]
     },
