@@ -1,5 +1,5 @@
 {
-  "version": 177,
+  "version": 178,
   "movies": [
     {
       "id": 7421892,
@@ -5473,6 +5473,22 @@
         "драма",
         "детектив",
         "криминал"
+      ]
+    },
+    {
+      "id": 7858035,
+      "ru": "Клара и Солнце",
+      "en": "Klara and the Sun",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 6.2,
+      "poster": "https://image.tmdb.org/t/p/w342/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "genres": [
+        "фантастика",
+        "драма"
       ]
     },
     {
@@ -11106,6 +11122,24 @@
       ]
     },
     {
+      "id": 8481600,
+      "ru": "Операция Кабул",
+      "en": "Sárkányok Kabul felett",
+      "year": "2025",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 6.071,
+      "poster": "https://image.tmdb.org/t/p/w342/rHOTaT34vaxzN7TAzgSWHiqCA5p.jpg",
+      "genres": [
+        "боевик",
+        "история",
+        "драма",
+        "военный"
+      ]
+    },
+    {
       "id": 8260458,
       "ru": "Взрослые",
       "en": "Adults",
@@ -13476,6 +13510,24 @@
         "Боевик и Приключения",
         "детектив",
         "НФ и Фэнтези"
+      ]
+    },
+    {
+      "id": 8064840,
+      "ru": "Сигнал",
+      "en": "시그널",
+      "year": "2016",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 8.2,
+      "poster": "https://image.tmdb.org/t/p/w342/mB6FlHFK0A4DPyuGTrlM4QgEkIH.jpg",
+      "genres": [
+        "криминал",
+        "детектив",
+        "НФ и Фэнтези",
+        "драма"
       ]
     },
     {
