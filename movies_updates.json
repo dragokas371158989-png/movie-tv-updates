@@ -1,5 +1,5 @@
 {
-  "version": 178,
+  "version": 179,
   "movies": [
     {
       "id": 7421892,
@@ -12435,6 +12435,23 @@
       ]
     },
     {
+      "id": 8107113,
+      "ru": "Убийства в одном здании",
+      "en": "Only Murders in the Building",
+      "year": "2021",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 8.4,
+      "poster": "https://image.tmdb.org/t/p/w342/3rYfn2on6qdgRLYCl3RldXMr0hK.jpg",
+      "genres": [
+        "комедия",
+        "детектив",
+        "криминал"
+      ]
+    },
+    {
       "id": 8232393,
       "ru": "6 LOVERS",
       "en": "6 LOVERS",
@@ -13395,6 +13412,23 @@
       "genres": [
         "НФ и Фэнтези",
         "драма"
+      ]
+    },
+    {
+      "id": 8072748,
+      "ru": "Страйк",
+      "en": "Strike",
+      "year": "2017",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.3,
+      "poster": "https://image.tmdb.org/t/p/w342/1AezfwbC0a887gD2xeT4boLcdaX.jpg",
+      "genres": [
+        "криминал",
+        "драма",
+        "детектив"
       ]
     },
     {
