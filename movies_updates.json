@@ -1,6 +1,173 @@
 {
-  "version": 179,
+  "version": 180,
   "movies": [
+    {
+      "id": 8408207,
+      "ru": "Новая эра",
+      "en": "Zero A.D.: The Birth of Christ",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 9.2,
+      "poster": "https://image.tmdb.org/t/p/w342/hcp2JkJcJg6MNlvjZBdvQeixGh1.jpg",
+      "genres": [
+        "драма",
+        "триллер"
+      ]
+    },
+    {
+      "id": 8391153,
+      "ru": "Пункт назначения. Семейное проклятие",
+      "en": "Kitab Sijjin & Illiyyin",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 6.938,
+      "poster": "https://image.tmdb.org/t/p/w342/6WTcQ95kWMLBi4HtxopXUW3QIsE.jpg",
+      "genres": [
+        "ужасы",
+        "триллер"
+      ]
+    },
+    {
+      "id": 7044450,
+      "ru": "Анжелика, маркиза ангелов",
+      "en": "Angélique, marquise des anges",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 6.7,
+      "poster": "https://image.tmdb.org/t/p/w342/lVVP0wC57xSpX296wFzaf1Mvjbw.jpg",
+      "genres": [
+        "приключения",
+        "мелодрама",
+        "история"
+      ]
+    },
+    {
+      "id": 8246215,
+      "ru": "Присяжная № 8",
+      "en": "Re-Creation",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 6.3,
+      "poster": "https://image.tmdb.org/t/p/w342/2stH8IyTpQT6LuLFlEGz2GB8dpt.jpg",
+      "genres": [
+        "драма",
+        "детектив",
+        "криминал"
+      ]
+    },
+    {
+      "id": 8603782,
+      "ru": "Чебурашка 3",
+      "en": "Чебурашка 3",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/7FN95Duex8XqqsB15qfRHqEAig7.jpg",
+      "genres": [
+        "комедия",
+        "семейный"
+      ]
+    },
+    {
+      "id": 8533842,
+      "ru": "Умка",
+      "en": "Умка",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/lbuaR3gDXMnWofiaOHWc4ohFQje.jpg",
+      "genres": [
+        "семейный",
+        "приключения",
+        "фэнтези"
+      ]
+    },
+    {
+      "id": 8511386,
+      "ru": "Хоттабыч",
+      "en": "Хоттабыч",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/9xi92hUmfHGjSSaVdtjtF4i2RvW.jpg",
+      "genres": [
+        "приключения",
+        "фэнтези"
+      ]
+    },
+    {
+      "id": 8401586,
+      "ru": "Соник в кино 4",
+      "en": "Sonic the Hedgehog 4",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
+      "genres": [
+        "комедия",
+        "боевик",
+        "семейный",
+        "фантастика"
+      ]
+    },
+    {
+      "id": 8288438,
+      "ru": "Годзилла и Конг: Сверхновая",
+      "en": "Godzilla x Kong: Supernova",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/7joh6rMXkO3R1JylkOKBw263d5y.jpg",
+      "genres": [
+        "фантастика",
+        "боевик",
+        "приключения"
+      ]
+    },
+    {
+      "id": 8273690,
+      "ru": "Волшебник Изумрудного города. Великий и ужасный",
+      "en": "Волшебник Изумрудного города. Великий и ужасный",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/inIBYDOXOZ57gyHfLYKBBnSj8Tu.jpg",
+      "genres": [
+        "фэнтези",
+        "семейный",
+        "приключения"
+      ]
+    },
     {
       "id": 7421892,
       "ru": "Шрэк 5",
@@ -1280,6 +1447,21 @@
         "фэнтези",
         "комедия",
         "семейный"
+      ]
+    },
+    {
+      "id": 8338215,
+      "ru": "Бунт",
+      "en": "Bunt",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 8.5,
+      "poster": "https://image.tmdb.org/t/p/w342/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
+      "genres": [
+        "драма"
       ]
     },
     {
@@ -3935,6 +4117,21 @@
       "poster": "https://image.tmdb.org/t/p/w342/KnhUSXgKqiG96mf4GofisAhhS2.jpg",
       "genres": [
         "криминал",
+        "драма"
+      ]
+    },
+    {
+      "id": 8310818,
+      "ru": "Указ Юнь Чу",
+      "en": "云初令",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.0,
+      "poster": "https://image.tmdb.org/t/p/w342/c3vQmkd9ZI2zunuZVwTau82Qtxs.jpg",
+      "genres": [
         "драма"
       ]
     },
@@ -7884,6 +8081,24 @@
       ]
     },
     {
+      "id": 8653298,
+      "ru": "ประเสริฐ",
+      "en": "ประเสริฐ",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/3fBaPL34Ny8ajcA4UESrg670hgB.jpg",
+      "genres": [
+        "боевик",
+        "драма",
+        "криминал",
+        "комедия"
+      ]
+    },
+    {
       "id": 8652306,
       "ru": "Капитан Невельской и земли Чёрного дракона",
       "en": "Капитан Невельской и земли Чёрного дракона",
@@ -8400,6 +8615,21 @@
         "фантастика",
         "фэнтези",
         "приключения"
+      ]
+    },
+    {
+      "id": 8526383,
+      "ru": "Дом-клетка. Спуск к дьяволу",
+      "en": "The Caged",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/zsYbfkb96qubvYTLdKNjtDv6Q2B.jpg",
+      "genres": [
+        "ужасы"
       ]
     },
     {
@@ -9083,6 +9313,23 @@
         "фэнтези",
         "приключения",
         "комедия"
+      ]
+    },
+    {
+      "id": 8336108,
+      "ru": "Требуются аферисты",
+      "en": "Rauls",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/qNFhh1JqBAtJti0w2ztLEvZKvKT.jpg",
+      "genres": [
+        "криминал",
+        "детектив",
+        "драма"
       ]
     },
     {
@@ -11270,6 +11517,21 @@
       ]
     },
     {
+      "id": 8250670,
+      "ru": "Макстон-холл",
+      "en": "Maxton Hall – Die Welt zwischen uns",
+      "year": "2024",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 8.3,
+      "poster": "https://image.tmdb.org/t/p/w342/zuptTf2SR1yQKfmGknY6uSm6oSX.jpg",
+      "genres": [
+        "драма"
+      ]
+    },
+    {
       "id": 8246246,
       "ru": "Красота в тёмных тонах",
       "en": "Beauty in Black",
@@ -11282,6 +11544,22 @@
       "poster": "https://image.tmdb.org/t/p/w342/fpsqN05UInbVMGZF0fC39Pg6CDh.jpg",
       "genres": [
         "драма"
+      ]
+    },
+    {
+      "id": 7693134,
+      "ru": "Дюна: Часть вторая",
+      "en": "Dune: Part Two",
+      "year": "2024",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 8.146,
+      "poster": "https://image.tmdb.org/t/p/w342/3aLghRkuJc9cs770fxo4a6YWht3.jpg",
+      "genres": [
+        "фантастика",
+        "приключения"
       ]
     },
     {
@@ -14588,6 +14866,23 @@
       "genres": [
         "комедия",
         "Реалити-шоу"
+      ]
+    },
+    {
+      "id": 8001402,
+      "ru": "Ходячие мертвецы",
+      "en": "The Walking Dead",
+      "year": "2010",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 8.076,
+      "poster": "https://image.tmdb.org/t/p/w342/3metsxLVhlJU0mNj5gVfKIih0EF.jpg",
+      "genres": [
+        "Боевик и Приключения",
+        "драма",
+        "НФ и Фэнтези"
       ]
     },
     {
