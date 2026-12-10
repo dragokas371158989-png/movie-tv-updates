@@ -1,5 +1,5 @@
 {
-  "version": 180,
+  "version": 181,
   "movies": [
     {
       "id": 8408207,
@@ -113,6 +113,24 @@
       "poster": "https://image.tmdb.org/t/p/w342/9xi92hUmfHGjSSaVdtjtF4i2RvW.jpg",
       "genres": [
         "приключения",
+        "фэнтези"
+      ]
+    },
+    {
+      "id": 8458319,
+      "ru": "Как приручить дракона 2",
+      "en": "How to Train Your Dragon 2",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/cCWu39xB8P5SFRCaCxgkzmxy9jE.jpg",
+      "genres": [
+        "боевик",
+        "приключения",
+        "семейный",
         "фэнтези"
       ]
     },
@@ -504,6 +522,22 @@
       "studio": "",
       "rating": 10.0,
       "poster": "https://image.tmdb.org/t/p/w342/bEWwDKX2djgGALwAprJwb2ElqqL.jpg",
+      "genres": [
+        "драма",
+        "криминал"
+      ]
+    },
+    {
+      "id": 8270596,
+      "ru": "Убийство Джонбенет Рэмси",
+      "en": "The Murder of JonBenét Ramsey",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 10.0,
+      "poster": "https://image.tmdb.org/t/p/w342/cCPgyhZOv1RzTCwqDC9dg8hK5YX.jpg",
       "genres": [
         "драма",
         "криминал"
