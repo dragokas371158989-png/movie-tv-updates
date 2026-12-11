@@ -1,5 +1,5 @@
 {
-  "version": 181,
+  "version": 182,
   "movies": [
     {
       "id": 8408207,
@@ -203,6 +203,24 @@
         "семейный",
         "фэнтези",
         "приключения"
+      ]
+    },
+    {
+      "id": 8623160,
+      "ru": "От чужого имени",
+      "en": "En nombre de otro",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 10.0,
+      "poster": "https://image.tmdb.org/t/p/w342/lDijgw5qbXeNFC7uCuzTPmwSeNF.jpg",
+      "genres": [
+        "триллер",
+        "криминал",
+        "драма",
+        "детектив"
       ]
     },
     {
@@ -3520,6 +3538,22 @@
       ]
     },
     {
+      "id": 8625106,
+      "ru": "Операция «Вечная мерзлота»",
+      "en": "Permafrost",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 7.2,
+      "poster": "https://image.tmdb.org/t/p/w342/4shmxwN37obgRXYritaIZFRJrHk.jpg",
+      "genres": [
+        "комедия",
+        "боевик"
+      ]
+    },
+    {
       "id": 8582770,
       "ru": "Специалист: Месть",
       "en": "धुरंधर: द रिवेंज",
@@ -5292,6 +5326,21 @@
       ]
     },
     {
+      "id": 8515392,
+      "ru": "День наперекосяк",
+      "en": "Bad Day",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 6.479,
+      "poster": "https://image.tmdb.org/t/p/w342/kWZaUs1doSiMBhrMT3UGIx2RNkR.jpg",
+      "genres": [
+        "комедия"
+      ]
+    },
+    {
       "id": 8401778,
       "ru": "Турбулентность",
       "en": "Turbulence",
@@ -6491,6 +6540,22 @@
       "genres": [
         "драма",
         "семейный"
+      ]
+    },
+    {
+      "id": 8256726,
+      "ru": "천천히 강렬하게",
+      "en": "천천히 강렬하게",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 5.7,
+      "poster": "https://image.tmdb.org/t/p/w342/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+      "genres": [
+        "драма",
+        "Война и Политика"
       ]
     },
     {
@@ -15263,6 +15328,21 @@
       "poster": "https://image.tmdb.org/t/p/w342/7Jzrp2piY29h8UgA2hEXsxCskt1.jpg",
       "genres": [
         "Новости",
+        "Ток-шоу"
+      ]
+    },
+    {
+      "id": 8023915,
+      "ru": "Markus Lanz",
+      "en": "Markus Lanz",
+      "year": "2008",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 5.4,
+      "poster": "https://image.tmdb.org/t/p/w342/tr4cLn4ecRASV0SPM9FRv0AJOQF.jpg",
+      "genres": [
         "Ток-шоу"
       ]
     },
