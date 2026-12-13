@@ -1,5 +1,5 @@
 {
-  "version": 183,
+  "version": 184,
   "movies": [
     {
       "id": 8408207,
@@ -621,6 +621,21 @@
       "genres": [
         "мелодрама",
         "комедия"
+      ]
+    },
+    {
+      "id": 8317326,
+      "ru": "Влюблённый глупец",
+      "en": "คนโง่รักเข(ล)า",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 9.778,
+      "poster": "https://image.tmdb.org/t/p/w342/qQgFY9HNKC1nuBLQB7frqb7jjx7.jpg",
+      "genres": [
+        "драма"
       ]
     },
     {
@@ -1681,6 +1696,23 @@
       "genres": [
         "комедия",
         "драма"
+      ]
+    },
+    {
+      "id": 8389765,
+      "ru": "Бэтмен: Падение рыцаря. Часть вторая",
+      "en": "Batman: Knightfall Part 2: Knightquest",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 8.4,
+      "poster": "https://image.tmdb.org/t/p/w342/nIc9dGVJAYtG3zMoHz8pWHmFC8B.jpg",
+      "genres": [
+        "мультфильм",
+        "боевик",
+        "приключения"
       ]
     },
     {
@@ -12061,6 +12093,22 @@
         "боевик",
         "фэнтези",
         "фантастика"
+      ]
+    },
+    {
+      "id": 8257161,
+      "ru": "喜人奇妙夜",
+      "en": "喜人奇妙夜",
+      "year": "2024",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 6.1,
+      "poster": "https://image.tmdb.org/t/p/w342/jOoIvXpHOj8xnFHMMbXhw5OHnBq.jpg",
+      "genres": [
+        "Реалити-шоу",
+        "комедия"
       ]
     },
     {
