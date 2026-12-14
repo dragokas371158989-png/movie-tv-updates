@@ -1,5 +1,5 @@
 {
-  "version": 184,
+  "version": 185,
   "movies": [
     {
       "id": 8408207,
@@ -10900,6 +10900,23 @@
       ]
     },
     {
+      "id": 8090869,
+      "ru": "Властелин колец: Охота за Голлумом",
+      "en": "The Lord of the Rings: The Hunt for Gollum",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/dZIj0MxV54VLf39RaD4xjzjjLOY.jpg",
+      "genres": [
+        "фэнтези",
+        "приключения",
+        "боевик"
+      ]
+    },
+    {
       "id": 8084244,
       "ru": "История игрушек 5",
       "en": "Toy Story 5",
@@ -14076,6 +14093,22 @@
       ]
     },
     {
+      "id": 8072896,
+      "ru": "미운 우리 새끼",
+      "en": "미운 우리 새끼",
+      "year": "2016",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.3,
+      "poster": "https://image.tmdb.org/t/p/w342/eFxC1aItvr2xGfG2Z7lXQt6CfnB.jpg",
+      "genres": [
+        "Реалити-шоу",
+        "Ток-шоу"
+      ]
+    },
+    {
       "id": 8067175,
       "ru": "Елена - принцесса Авалора",
       "en": "Elena of Avalor",
@@ -16192,6 +16225,23 @@
       "genres": [
         "приключения",
         "фэнтези"
+      ]
+    },
+    {
+      "id": 8040663,
+      "ru": "Напарники",
+      "en": "相棒",
+      "year": "2002",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.5,
+      "poster": "https://image.tmdb.org/t/p/w342/lahVy2ZYCDrVc5Rhgj1qqq4WIau.jpg",
+      "genres": [
+        "драма",
+        "криминал",
+        "детектив"
       ]
     },
     {
