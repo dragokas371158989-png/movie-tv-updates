@@ -1,5 +1,5 @@
 {
-  "version": 186,
+  "version": 187,
   "movies": [
     {
       "id": 8408207,
@@ -859,6 +859,22 @@
       "genres": [
         "мультфильм",
         "приключения"
+      ]
+    },
+    {
+      "id": 8284200,
+      "ru": "新聊斋",
+      "en": "新聊斋",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 9.333,
+      "poster": "https://image.tmdb.org/t/p/w342/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
+      "genres": [
+        "драма",
+        "НФ и Фэнтези"
       ]
     },
     {
@@ -3288,6 +3304,23 @@
       "genres": [
         "мелодрама",
         "драма"
+      ]
+    },
+    {
+      "id": 8458099,
+      "ru": "Единственный карманник в Нью-Йорке",
+      "en": "The Only Living Pickpocket in New York",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 7.5,
+      "poster": "https://image.tmdb.org/t/p/w342/9Jowe16rCjAi3KXWH2dvsx7E2aq.jpg",
+      "genres": [
+        "криминал",
+        "драма",
+        "триллер"
       ]
     },
     {
@@ -6129,6 +6162,21 @@
       ]
     },
     {
+      "id": 8559982,
+      "ru": "Give Me Some Sugah",
+      "en": "Give Me Some Sugah",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 6.0,
+      "poster": "https://image.tmdb.org/t/p/w342/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "genres": [
+        "драма"
+      ]
+    },
+    {
       "id": 8517069,
       "ru": "Марк глазами Софии",
       "en": "Marc by Sofia",
@@ -6622,6 +6670,21 @@
         "приключения",
         "фэнтези",
         "боевик"
+      ]
+    },
+    {
+      "id": 8870711,
+      "ru": "Avengers: Doomsday World Premiere",
+      "en": "Avengers: Doomsday World Premiere",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 5.7,
+      "poster": "https://image.tmdb.org/t/p/w342/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+      "genres": [
+        "документальный"
       ]
     },
     {
@@ -12076,6 +12139,21 @@
       ]
     },
     {
+      "id": 8249522,
+      "ru": "Игры Биста",
+      "en": "Beast Games",
+      "year": "2024",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.3,
+      "poster": "https://image.tmdb.org/t/p/w342/g1Yih7u84Z4NHvBtHUAeMqe5Z8x.jpg",
+      "genres": [
+        "Реалити-шоу"
+      ]
+    },
+    {
       "id": 8203744,
       "ru": "Шугар",
       "en": "Sugar",
@@ -12203,6 +12281,22 @@
       "poster": "https://image.tmdb.org/t/p/w342/i4iZttWVjGQZaJzB8Wmess2T6C3.jpg",
       "genres": [
         "мультфильм"
+      ]
+    },
+    {
+      "id": 8230003,
+      "ru": "Боец в клетке",
+      "en": "La Cage",
+      "year": "2024",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 6.7,
+      "poster": "https://image.tmdb.org/t/p/w342/sF1ltbcXuxjzxGXMa75F1Ro9gER.jpg",
+      "genres": [
+        "Боевик и Приключения",
+        "драма"
       ]
     },
     {
