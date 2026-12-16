@@ -1,5 +1,5 @@
 {
-  "version": 185,
+  "version": 186,
   "movies": [
     {
       "id": 8408207,
@@ -68,6 +68,70 @@
       ]
     },
     {
+      "id": 8430841,
+      "ru": "Призрак оперы",
+      "en": "Le fantôme de l'opéra",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 6.1,
+      "poster": "https://image.tmdb.org/t/p/w342/deY8Pmr2Y12qersNRFl2vbUsMiB.jpg",
+      "genres": [
+        "триллер",
+        "мелодрама",
+        "детектив"
+      ]
+    },
+    {
+      "id": 8198746,
+      "ru": "Над бездной",
+      "en": "Above the Below",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 4.9,
+      "poster": "https://image.tmdb.org/t/p/w342/xdetoof0EePG3jp7mb2q5ZZyTvW.jpg",
+      "genres": [
+        "фантастика",
+        "триллер"
+      ]
+    },
+    {
+      "id": 8627094,
+      "ru": "Городские легенды. Секрет куклы",
+      "en": "กัม มะ เว คะ",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 2.5,
+      "poster": "https://image.tmdb.org/t/p/w342/9CuzCp47qps89MZDIZyRanfDfoW.jpg",
+      "genres": [
+        "ужасы"
+      ]
+    },
+    {
+      "id": 8667840,
+      "ru": "Ночной гость",
+      "en": "Ночной гость",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/glIB4q4ktPGn11VeNbGxN1peg6t.jpg",
+      "genres": [
+        "драма",
+        "комедия"
+      ]
+    },
+    {
       "id": 8603782,
       "ru": "Чебурашка 3",
       "en": "Чебурашка 3",
@@ -114,6 +178,21 @@
       "genres": [
         "приключения",
         "фэнтези"
+      ]
+    },
+    {
+      "id": 8464326,
+      "ru": "Старый новый бывший",
+      "en": "Старый новый бывший",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/rR23nuP3sSMuveW79RG1auMJrPR.jpg",
+      "genres": [
+        "драма"
       ]
     },
     {
@@ -944,6 +1023,22 @@
       ]
     },
     {
+      "id": 8337372,
+      "ru": "Эшреф Тек",
+      "en": "Eşref Tek",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 9.0,
+      "poster": "https://image.tmdb.org/t/p/w342/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
+      "genres": [
+        "Боевик и Приключения",
+        "криминал"
+      ]
+    },
+    {
       "id": 8318918,
       "ru": "LEGO ONE PIECE",
       "en": "LEGO ONE PIECE",
@@ -1332,6 +1427,23 @@
         "комедия",
         "криминал",
         "триллер"
+      ]
+    },
+    {
+      "id": 8255834,
+      "ru": "Гарфилд",
+      "en": "Garfield",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 8.8,
+      "poster": "https://image.tmdb.org/t/p/w342/hgxaiylmuPwa4wi5smYaixbJSwW.jpg",
+      "genres": [
+        "мультфильм",
+        "комедия",
+        "семейный"
       ]
     },
     {
@@ -9165,6 +9277,21 @@
       ]
     },
     {
+      "id": 8421903,
+      "ru": "Оборотень",
+      "en": "Werwulf",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/5zxAS6X4KOLJeSK12ObPATo2dww.jpg",
+      "genres": [
+        "ужасы"
+      ]
+    },
+    {
       "id": 8416303,
       "ru": "Морозко",
       "en": "Морозко",
@@ -13007,6 +13134,22 @@
         "боевик",
         "приключения",
         "фантастика"
+      ]
+    },
+    {
+      "id": 7438631,
+      "ru": "Дюна",
+      "en": "Dune",
+      "year": "2021",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 7.787,
+      "poster": "https://image.tmdb.org/t/p/w342/3hbXNclcHaj5KiF6kK41GBMjyFr.jpg",
+      "genres": [
+        "фантастика",
+        "приключения"
       ]
     },
     {
