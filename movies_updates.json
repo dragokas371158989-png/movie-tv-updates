@@ -1,5 +1,5 @@
 {
-  "version": 187,
+  "version": 188,
   "movies": [
     {
       "id": 8408207,
@@ -9751,6 +9751,22 @@
       ]
     },
     {
+      "id": 8320759,
+      "ru": "Потом глаза увидят",
+      "en": "Sonra Gözler Görür",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+      "genres": [
+        "драма",
+        "криминал"
+      ]
+    },
+    {
       "id": 8316702,
       "ru": "파이널 테이블",
       "en": "파이널 테이블",
@@ -10184,6 +10200,21 @@
       ]
     },
     {
+      "id": 8289729,
+      "ru": "На новой земле",
+      "en": "Unaccustomed Earth",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/woKoBzADQDl6roxcCERAnGLgYf9.jpg",
+      "genres": [
+        "драма"
+      ]
+    },
+    {
       "id": 8289423,
       "ru": "나를 충전해줘",
       "en": "나를 충전해줘",
@@ -10376,6 +10407,23 @@
       "genres": [
         "детектив",
         "триллер"
+      ]
+    },
+    {
+      "id": 8283220,
+      "ru": "国民クイズ",
+      "en": "国民クイズ",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/3L8El6VH4CL1pdz9JgnGsHXeGra.jpg",
+      "genres": [
+        "НФ и Фэнтези",
+        "Боевик и Приключения",
+        "драма"
       ]
     },
     {
