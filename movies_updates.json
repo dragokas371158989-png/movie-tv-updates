@@ -1,5 +1,5 @@
 {
-  "version": 188,
+  "version": 189,
   "movies": [
     {
       "id": 8408207,
@@ -541,6 +541,23 @@
       "genres": [
         "драма",
         "детектив"
+      ]
+    },
+    {
+      "id": 8296244,
+      "ru": "Король Фриско",
+      "en": "Frisco King",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 10.0,
+      "poster": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "genres": [
+        "криминал",
+        "драма",
+        "комедия"
       ]
     },
     {
@@ -2481,6 +2498,22 @@
       ]
     },
     {
+      "id": 8291074,
+      "ru": "ted: the animated series",
+      "en": "ted: the animated series",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 8.0,
+      "poster": "https://image.tmdb.org/t/p/w342/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+      "genres": [
+        "мультфильм",
+        "комедия"
+      ]
+    },
+    {
       "id": 8290234,
       "ru": "Любовный недуг",
       "en": "Mal de amores",
@@ -2840,6 +2873,24 @@
         "комедия",
         "триллер",
         "драма"
+      ]
+    },
+    {
+      "id": 7940009,
+      "ru": "Рэй Ганн",
+      "en": "Ray Gunn",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 7.8,
+      "poster": "https://image.tmdb.org/t/p/w342/oPoJTWF0JhhtCBkSXvtlsM0kr6r.jpg",
+      "genres": [
+        "мультфильм",
+        "фантастика",
+        "криминал",
+        "детектив"
       ]
     },
     {
@@ -14560,6 +14611,23 @@
       ]
     },
     {
+      "id": 7157336,
+      "ru": "Интерстеллар",
+      "en": "Interstellar",
+      "year": "2014",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 8.495,
+      "poster": "https://image.tmdb.org/t/p/w342/vReLRjDV9XPhiOSEW7QWow4DXwf.jpg",
+      "genres": [
+        "приключения",
+        "драма",
+        "фантастика"
+      ]
+    },
+    {
       "id": 8058841,
       "ru": "Полиция Чикаго",
       "en": "Chicago P.D.",
@@ -16949,6 +17017,22 @@
       "genres": [
         "Мыльная опера",
         "драма"
+      ]
+    },
+    {
+      "id": 8065278,
+      "ru": "SBS 인기가요",
+      "en": "SBS 인기가요",
+      "year": "1998",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.5,
+      "poster": "https://image.tmdb.org/t/p/w342/tiJQs4euOHdIPc7tTnB0eonQvqV.jpg",
+      "genres": [
+        "Реалити-шоу",
+        "семейный"
       ]
     },
     {
