@@ -1,5 +1,5 @@
 {
-  "version": 189,
+  "version": 190,
   "movies": [
     {
       "id": 8408207,
@@ -7865,6 +7865,22 @@
       ]
     },
     {
+      "id": 8417487,
+      "ru": "चोर निकल के भागा २",
+      "en": "चोर निकल के भागा २",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 2.944,
+      "poster": "https://image.tmdb.org/t/p/w342/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "genres": [
+        "боевик",
+        "драма"
+      ]
+    },
+    {
       "id": 8492566,
       "ru": "Dracula Eternal",
       "en": "Dracula Eternal",
@@ -8006,6 +8022,22 @@
       "poster": "https://image.tmdb.org/t/p/w342/a2tlL5zKEEUj46VfFadyjAZmjUo.jpg",
       "genres": [
         "комедия"
+      ]
+    },
+    {
+      "id": 8827191,
+      "ru": "Вперёд в прошлое",
+      "en": "Вперёд в прошлое",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/2WvuPmztcHsYPN5WPWsM7yWXNlm.jpg",
+      "genres": [
+        "приключения",
+        "семейный"
       ]
     },
     {
@@ -12049,6 +12081,24 @@
         "мультфильм",
         "Боевик и Приключения",
         "НФ и Фэнтези"
+      ]
+    },
+    {
+      "id": 8236356,
+      "ru": "Семейный план",
+      "en": "가족계획",
+      "year": "2024",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 8.0,
+      "poster": "https://image.tmdb.org/t/p/w342/3Ee1rjX1aycWOHQux9rzLMVWNnt.jpg",
+      "genres": [
+        "драма",
+        "криминал",
+        "комедия",
+        "детектив"
       ]
     },
     {
