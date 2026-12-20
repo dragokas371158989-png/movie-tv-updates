@@ -1,5 +1,5 @@
 {
-  "version": 190,
+  "version": 191,
   "movies": [
     {
       "id": 8408207,
@@ -113,6 +113,21 @@
       "poster": "https://image.tmdb.org/t/p/w342/9CuzCp47qps89MZDIZyRanfDfoW.jpg",
       "genres": [
         "ужасы"
+      ]
+    },
+    {
+      "id": 8886406,
+      "ru": "Little Trucks: A New Year's Adventure",
+      "en": "Little Trucks: A New Year's Adventure",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/tGGpss8TmztXgds4PyRqSPb6yw0.jpg",
+      "genres": [
+        "мультфильм"
       ]
     },
     {
@@ -262,6 +277,23 @@
       "genres": [
         "фэнтези",
         "семейный",
+        "приключения"
+      ]
+    },
+    {
+      "id": 8003598,
+      "ru": "Мстители: Тайные войны",
+      "en": "Avengers: Secret Wars",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/84ONKVKl3ZGFsnqj4hpSpnl2F8A.jpg",
+      "genres": [
+        "фантастика",
+        "боевик",
         "приключения"
       ]
     },
@@ -11370,6 +11402,23 @@
       "poster": "https://image.tmdb.org/t/p/w342/gP1oFJegJ9Jl68aNYTvM0wDfzzj.jpg",
       "genres": [
         "драма"
+      ]
+    },
+    {
+      "id": 7659615,
+      "ru": "Ник и нефритовое дерево",
+      "en": "Ник и нефритовое дерево",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/jQCFdRuAj4aIKsDl6jEX4tXUivX.jpg",
+      "genres": [
+        "мультфильм",
+        "семейный",
+        "фэнтези"
       ]
     },
     {
