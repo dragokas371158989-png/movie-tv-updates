@@ -1,5 +1,5 @@
 {
-  "version": 191,
+  "version": 192,
   "movies": [
     {
       "id": 8408207,
@@ -12876,6 +12876,22 @@
       "genres": [
         "Реалити-шоу",
         "комедия"
+      ]
+    },
+    {
+      "id": 8207863,
+      "ru": "Мэйфейрские ведьмы",
+      "en": "Mayfair Witches",
+      "year": "2023",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.3,
+      "poster": "https://image.tmdb.org/t/p/w342/lI2E4LAeMEIdbxP5QAUhMQ9ONMK.jpg",
+      "genres": [
+        "драма",
+        "НФ и Фэнтези"
       ]
     },
     {
