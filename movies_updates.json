@@ -1,5 +1,5 @@
 {
-  "version": 192,
+  "version": 193,
   "movies": [
     {
       "id": 8408207,
@@ -2336,6 +2336,22 @@
       ]
     },
     {
+      "id": 8585239,
+      "ru": "Тусовщик",
+      "en": "Club Kid",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 8.0,
+      "poster": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "genres": [
+        "комедия",
+        "драма"
+      ]
+    },
+    {
       "id": 8516698,
       "ru": "Последний рассвет",
       "en": "The Last Sunrise",
@@ -3467,6 +3483,23 @@
       "genres": [
         "семейный",
         "приключения"
+      ]
+    },
+    {
+      "id": 8260649,
+      "ru": "Джуманджи: Великий побег",
+      "en": "Jumanji: Open World",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 7.5,
+      "poster": "https://image.tmdb.org/t/p/w342/5rghSS54W0MvCO3ix0PL1OGCftv.jpg",
+      "genres": [
+        "приключения",
+        "комедия",
+        "фэнтези"
       ]
     },
     {
@@ -5963,6 +5996,25 @@
       "poster": "https://image.tmdb.org/t/p/w342/kGqVIxC0FH4AbbBXjaVFqXQ3Azz.jpg",
       "genres": [
         "драма"
+      ]
+    },
+    {
+      "id": 8300926,
+      "ru": "Angry Birds 3 в кино",
+      "en": "The Angry Birds Movie 3",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 6.2,
+      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "genres": [
+        "приключения",
+        "мультфильм",
+        "комедия",
+        "семейный",
+        "фантастика"
       ]
     },
     {
@@ -11502,6 +11554,21 @@
       ]
     },
     {
+      "id": 8250307,
+      "ru": "Больница Питт",
+      "en": "The Pitt",
+      "year": "2025",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 8.704,
+      "poster": "https://image.tmdb.org/t/p/w342/qNABFhduyxg5gvzFuuSPFRh2uls.jpg",
+      "genres": [
+        "драма"
+      ]
+    },
+    {
       "id": 8207484,
       "ru": "Чужестранка: Кровь от крови моей",
       "en": "Outlander: Blood of My Blood",
@@ -15516,6 +15583,23 @@
         "криминал",
         "драма",
         "детектив"
+      ]
+    },
+    {
+      "id": 7027205,
+      "ru": "Начало",
+      "en": "Inception",
+      "year": "2010",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 8.373,
+      "poster": "https://image.tmdb.org/t/p/w342/piQXcdOGgv1O9HQ07pI0tnjkGJw.jpg",
+      "genres": [
+        "боевик",
+        "фантастика",
+        "криминал"
       ]
     },
     {
