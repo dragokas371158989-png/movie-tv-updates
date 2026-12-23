@@ -1,5 +1,5 @@
 {
-  "version": 193,
+  "version": 194,
   "movies": [
     {
       "id": 8408207,
@@ -12,6 +12,22 @@
       "studio": "",
       "rating": 9.2,
       "poster": "https://image.tmdb.org/t/p/w342/hcp2JkJcJg6MNlvjZBdvQeixGh1.jpg",
+      "genres": [
+        "драма",
+        "триллер"
+      ]
+    },
+    {
+      "id": 8473784,
+      "ru": "Бункер",
+      "en": "Bunker",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 7.5,
+      "poster": "https://image.tmdb.org/t/p/w342/aUxKVM5PYHCq0ueux2KgYqfSZZe.jpg",
       "genres": [
         "драма",
         "триллер"
@@ -31,6 +47,22 @@
       "genres": [
         "ужасы",
         "триллер"
+      ]
+    },
+    {
+      "id": 8397375,
+      "ru": "Дороже денег",
+      "en": "La vita va così",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 6.893,
+      "poster": "https://image.tmdb.org/t/p/w342/nvK2gNXcdpFAEiekzsyd2De65Zu.jpg",
+      "genres": [
+        "комедия",
+        "драма"
       ]
     },
     {
@@ -128,6 +160,36 @@
       "poster": "https://image.tmdb.org/t/p/w342/tGGpss8TmztXgds4PyRqSPb6yw0.jpg",
       "genres": [
         "мультфильм"
+      ]
+    },
+    {
+      "id": 8823081,
+      "ru": "Окулус. Чёрное зеркало",
+      "en": "The 100 Candles Game: Dark Mirror",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/6XRyaMUvLNX6uj68u2UhyExtmEI.jpg",
+      "genres": [
+        "ужасы"
+      ]
+    },
+    {
+      "id": 8764772,
+      "ru": "Мороз",
+      "en": "Мороз",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/hXdtmli3RjPvahU03FcaW2yLpP9.jpg",
+      "genres": [
+        "драма"
       ]
     },
     {
@@ -278,6 +340,39 @@
         "фэнтези",
         "семейный",
         "приключения"
+      ]
+    },
+    {
+      "id": 8270736,
+      "ru": "Дом ходуном",
+      "en": "Дом ходуном",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/9TWgnA0M33plOpnsRHhRcdGVleH.jpg",
+      "genres": [
+        "комедия",
+        "семейный"
+      ]
+    },
+    {
+      "id": 8177369,
+      "ru": "Легенда о Зельде",
+      "en": "The Legend of Zelda",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
+      "genres": [
+        "боевик",
+        "приключения",
+        "фэнтези"
       ]
     },
     {
@@ -3174,6 +3269,23 @@
         "криминал",
         "драма",
         "триллер"
+      ]
+    },
+    {
+      "id": 8457866,
+      "ru": "Новые похождения Клиффа Бута",
+      "en": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 7.603,
+      "poster": "https://image.tmdb.org/t/p/w342/mPX4RtwNOuf3Bhce77ApxOWhYKn.jpg",
+      "genres": [
+        "триллер",
+        "комедия",
+        "драма"
       ]
     },
     {
@@ -11174,6 +11286,22 @@
       ]
     },
     {
+      "id": 8145110,
+      "ru": "किंग",
+      "en": "किंग",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "genres": [
+        "боевик",
+        "триллер"
+      ]
+    },
+    {
       "id": 8128204,
       "ru": "Feed",
       "en": "Feed",
@@ -15272,6 +15400,23 @@
         "мультфильм",
         "Боевик и Приключения",
         "НФ и Фэнтези"
+      ]
+    },
+    {
+      "id": 7024428,
+      "ru": "Мстители",
+      "en": "The Avengers",
+      "year": "2012",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 8.089,
+      "poster": "https://image.tmdb.org/t/p/w342/ztkYgL0zHJLnEPY5VabK9OlmXxx.jpg",
+      "genres": [
+        "фантастика",
+        "боевик",
+        "приключения"
       ]
     },
     {
