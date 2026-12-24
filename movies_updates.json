@@ -1,5 +1,5 @@
 {
-  "version": 194,
+  "version": 195,
   "movies": [
     {
       "id": 8408207,
@@ -1311,6 +1311,21 @@
         "мультфильм",
         "Боевик и Приключения",
         "НФ и Фэнтези"
+      ]
+    },
+    {
+      "id": 8297430,
+      "ru": "紫色大丽花",
+      "en": "紫色大丽花",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 9.0,
+      "poster": "https://image.tmdb.org/t/p/w342/ca6Jb9iBOJqt0w9EQV3mHBjuZc4.jpg",
+      "genres": [
+        "драма"
       ]
     },
     {
@@ -10367,6 +10382,21 @@
       ]
     },
     {
+      "id": 8294484,
+      "ru": "明日乐园",
+      "en": "明日乐园",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/qfM24RlTzPEbnmCI7NULnEx4rj.jpg",
+      "genres": [
+        "НФ и Фэнтези"
+      ]
+    },
+    {
       "id": 8294189,
       "ru": "The Mongoose",
       "en": "The Mongoose",
@@ -13896,6 +13926,22 @@
         "комедия",
         "драма",
         "НФ и Фэнтези"
+      ]
+    },
+    {
+      "id": 8082596,
+      "ru": "Эмили в Париже",
+      "en": "Emily in Paris",
+      "year": "2020",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.5,
+      "poster": "https://image.tmdb.org/t/p/w342/uiIMDsvRfk0xNxr3pHKCo9THtFD.jpg",
+      "genres": [
+        "драма",
+        "комедия"
       ]
     },
     {
