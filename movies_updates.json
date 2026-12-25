@@ -1,5 +1,5 @@
 {
-  "version": 195,
+  "version": 196,
   "movies": [
     {
       "id": 8408207,
@@ -6424,6 +6424,22 @@
       ]
     },
     {
+      "id": 8579433,
+      "ru": "크로스 2",
+      "en": "크로스 2",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 6.0,
+      "poster": "https://image.tmdb.org/t/p/w342/ym2DZMaUA9slGG18LGN7OfvbXeV.jpg",
+      "genres": [
+        "боевик",
+        "комедия"
+      ]
+    },
+    {
       "id": 8559982,
       "ru": "Give Me Some Sugah",
       "en": "Give Me Some Sugah",
@@ -7946,6 +7962,23 @@
         "драма",
         "вестерн",
         "семейный"
+      ]
+    },
+    {
+      "id": 8620334,
+      "ru": "Zemsta",
+      "en": "Zemsta",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 4.0,
+      "poster": "https://image.tmdb.org/t/p/w342/ztldH9GR4W9gnddTWnbf0lwPCb5.jpg",
+      "genres": [
+        "комедия",
+        "триллер",
+        "криминал"
       ]
     },
     {
