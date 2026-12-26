@@ -1,5 +1,5 @@
 {
-  "version": 196,
+  "version": 197,
   "movies": [
     {
       "id": 8408207,
@@ -1635,6 +1635,22 @@
       "genres": [
         "боевик",
         "триллер"
+      ]
+    },
+    {
+      "id": 8320909,
+      "ru": "Свадьба светлячков",
+      "en": "ホタルの嫁入り",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 8.723,
+      "poster": "https://image.tmdb.org/t/p/w342/fOOayPHmDefggfDNL0NZA02Vr2.jpg",
+      "genres": [
+        "мультфильм",
+        "драма"
       ]
     },
     {
@@ -10319,6 +10335,21 @@
       ]
     },
     {
+      "id": 8302986,
+      "ru": "너의 그라운드",
+      "en": "너의 그라운드",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/qa3hmudk5UR6ydwwpikMEdhEfeE.jpg",
+      "genres": [
+        "драма"
+      ]
+    },
+    {
       "id": 8301626,
       "ru": "A Tale of Two Cities",
       "en": "A Tale of Two Cities",
@@ -15575,6 +15606,24 @@
       "genres": [
         "Боевик и Приключения",
         "драма",
+        "комедия"
+      ]
+    },
+    {
+      "id": 8037606,
+      "ru": "Удивительный мир Гамбола",
+      "en": "The Amazing World of Gumball",
+      "year": "2011",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 8.533,
+      "poster": "https://image.tmdb.org/t/p/w342/yPNHD8IAqX0nqlkSl1k4n4UdaCR.jpg",
+      "genres": [
+        "мультфильм",
+        "семейный",
+        "НФ и Фэнтези",
         "комедия"
       ]
     },
