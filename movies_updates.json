@@ -1,5 +1,5 @@
 {
-  "version": 197,
+  "version": 198,
   "movies": [
     {
       "id": 8408207,
@@ -12159,6 +12159,23 @@
       "genres": [
         "криминал",
         "драма"
+      ]
+    },
+    {
+      "id": 8224021,
+      "ru": "Убийства в Оре",
+      "en": "Åremorden",
+      "year": "2025",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 6.7,
+      "poster": "https://image.tmdb.org/t/p/w342/dJDrH6O8ei4Sw4YFgIqmkGnjKre.jpg",
+      "genres": [
+        "драма",
+        "криминал",
+        "детектив"
       ]
     },
     {
