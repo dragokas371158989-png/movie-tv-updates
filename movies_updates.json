@@ -1,5 +1,5 @@
 {
-  "version": 198,
+  "version": 199,
   "movies": [
     {
       "id": 8408207,
@@ -4167,6 +4167,24 @@
         "ужасы",
         "детектив",
         "фантастика"
+      ]
+    },
+    {
+      "id": 8313587,
+      "ru": "GROTESQQQUE -グロテスク-",
+      "en": "GROTESQQQUE -グロテスク-",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 7.167,
+      "poster": "https://image.tmdb.org/t/p/w342/tLiCExCaevA5t2mXwsW6qUfimVE.jpg",
+      "genres": [
+        "мультфильм",
+        "фантастика",
+        "боевик",
+        "драма"
       ]
     },
     {
@@ -15131,6 +15149,22 @@
       ]
     },
     {
+      "id": 8071026,
+      "ru": "Супер Крылья. Джетт и его друзья",
+      "en": "출동! 슈퍼윙스",
+      "year": "2014",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 6.3,
+      "poster": "https://image.tmdb.org/t/p/w342/gvHwUZOivDtwCUB48Wdnx5BO2Vp.jpg",
+      "genres": [
+        "мультфильм",
+        "Детский"
+      ]
+    },
+    {
       "id": 8059941,
       "ru": "Ночное шоу с Джимми Фэллоном",
       "en": "The Tonight Show Starring Jimmy Fallon",
@@ -17840,6 +17874,25 @@
         "боевик",
         "триллер",
         "криминал"
+      ]
+    },
+    {
+      "id": 8034860,
+      "ru": "Мальчик-ниндзя Рантаро",
+      "en": "忍たま乱太郎",
+      "year": "1993",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 6.9,
+      "poster": "https://image.tmdb.org/t/p/w342/fzNiSp0HhCthOTYu9IYWlPPa7fU.jpg",
+      "genres": [
+        "комедия",
+        "Боевик и Приключения",
+        "Детский",
+        "мультфильм",
+        "семейный"
       ]
     },
     {
