@@ -1,5 +1,5 @@
 {
-  "version": 199,
+  "version": 200,
   "movies": [
     {
       "id": 8408207,
@@ -31,6 +31,22 @@
       "genres": [
         "драма",
         "триллер"
+      ]
+    },
+    {
+      "id": 8492198,
+      "ru": "Искусственный интеллект",
+      "en": "Artificial",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 7.25,
+      "poster": "https://image.tmdb.org/t/p/w342/yszP3vgwStEiNLT3ZIa4u1Qj5KT.jpg",
+      "genres": [
+        "драма",
+        "комедия"
       ]
     },
     {
@@ -133,6 +149,22 @@
       ]
     },
     {
+      "id": 8462861,
+      "ru": "Остров пауков",
+      "en": "Spider Island",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 4.632,
+      "poster": "https://image.tmdb.org/t/p/w342/gdCRJ1kwZu2WSCRhgnjfLz28or8.jpg",
+      "genres": [
+        "ужасы",
+        "комедия"
+      ]
+    },
+    {
       "id": 8627094,
       "ru": "Городские легенды. Секрет куклы",
       "en": "กัม มะ เว คะ",
@@ -193,6 +225,21 @@
       ]
     },
     {
+      "id": 8745101,
+      "ru": "Проект Ё",
+      "en": "Проект Ё",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/aNBBfAVKbcZ2xBV4rfhFPGJHxPf.jpg",
+      "genres": [
+        "драма"
+      ]
+    },
+    {
       "id": 8667840,
       "ru": "Ночной гость",
       "en": "Ночной гость",
@@ -206,6 +253,21 @@
       "genres": [
         "драма",
         "комедия"
+      ]
+    },
+    {
+      "id": 8655553,
+      "ru": "Снежная восьмёрка",
+      "en": "Снежная восьмёрка",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/cGTUGUlhRw11WhoDqc1nnpdaTWO.jpg",
+      "genres": [
+        "драма"
       ]
     },
     {
@@ -288,6 +350,23 @@
         "приключения",
         "семейный",
         "фэнтези"
+      ]
+    },
+    {
+      "id": 8440769,
+      "ru": "Пчеловод 2",
+      "en": "The Beekeeper 2",
+      "year": "2027",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/2TtxT03cd6Hxq8JnOhRbW7nWm34.jpg",
+      "genres": [
+        "боевик",
+        "криминал",
+        "триллер"
       ]
     },
     {
@@ -970,6 +1049,22 @@
       "genres": [
         "Боевик и Приключения",
         "НФ и Фэнтези"
+      ]
+    },
+    {
+      "id": 8279405,
+      "ru": "心诉",
+      "en": "心诉",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 9.5,
+      "poster": "https://image.tmdb.org/t/p/w342/6wb8lo1pa8PZKHl9wI7SaLTQZ2T.jpg",
+      "genres": [
+        "драма",
+        "детектив"
       ]
     },
     {
@@ -17346,6 +17441,22 @@
       ]
     },
     {
+      "id": 8018495,
+      "ru": "Без остановки",
+      "en": "논스톱",
+      "year": "2000",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 5.3,
+      "poster": "https://image.tmdb.org/t/p/w342/elXJzhz1dM0lO7fK2BfO2pVtC7l.jpg",
+      "genres": [
+        "драма",
+        "комедия"
+      ]
+    },
+    {
       "id": 8006060,
       "ru": "क्योंकि सास भी कभी बहू थी",
       "en": "क्योंकि सास भी कभी बहू थी",
@@ -17802,6 +17913,22 @@
       ]
     },
     {
+      "id": 8015844,
+      "ru": "真情",
+      "en": "真情",
+      "year": "1995",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w342/fpOAhBePSowxPsRUUT0ov9tMXwc.jpg",
+      "genres": [
+        "драма",
+        "комедия"
+      ]
+    },
+    {
       "id": 8001668,
       "ru": "Друзья",
       "en": "Friends",
@@ -17923,6 +18050,22 @@
       "poster": "https://image.tmdb.org/t/p/w342/fTBC5EpsgKmli9VQcJMtqQ08Qj4.jpg",
       "genres": [
         "Ток-шоу",
+        "комедия"
+      ]
+    },
+    {
+      "id": 8030623,
+      "ru": "Син-тян",
+      "en": "クレヨンしんちゃん",
+      "year": "1992",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.7,
+      "poster": "https://image.tmdb.org/t/p/w342/hHEW7BZbufaM0erzk0jtW5bB3gn.jpg",
+      "genres": [
+        "мультфильм",
         "комедия"
       ]
     },
@@ -18064,6 +18207,22 @@
       "poster": "https://image.tmdb.org/t/p/w342/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
       "genres": [
         "Мыльная опера"
+      ]
+    },
+    {
+      "id": 8072974,
+      "ru": "ダウンタウンのガキの使いやあらへんで！",
+      "en": "ダウンタウンのガキの使いやあらへんで！",
+      "year": "1989",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 9.3,
+      "poster": "https://image.tmdb.org/t/p/w342/59IPwylg1xLeYigjH9bDauN7MCq.jpg",
+      "genres": [
+        "комедия",
+        "Ток-шоу"
       ]
     },
     {
@@ -18460,6 +18619,23 @@
       "genres": [
         "Детский",
         "комедия"
+      ]
+    },
+    {
+      "id": 8153485,
+      "ru": "サザエさん",
+      "en": "サザエさん",
+      "year": "1969",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.0,
+      "poster": "https://image.tmdb.org/t/p/w342/ovOdOiGr0xHxB8rCwLSXAchCrta.jpg",
+      "genres": [
+        "мультфильм",
+        "комедия",
+        "семейный"
       ]
     },
     {
