@@ -1,5 +1,5 @@
 {
-  "version": 200,
+  "version": 201,
   "movies": [
     {
       "id": 8408207,
@@ -2829,6 +2829,22 @@
       ]
     },
     {
+      "id": 8286160,
+      "ru": "美顺与长生",
+      "en": "美顺与长生",
+      "year": "2026",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 8.0,
+      "poster": "https://image.tmdb.org/t/p/w342/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg",
+      "genres": [
+        "драма",
+        "семейный"
+      ]
+    },
+    {
       "id": 8280115,
       "ru": "Путь мальчика-воина",
       "en": "Way of the Warrior Kid",
@@ -3024,6 +3040,22 @@
       "genres": [
         "криминал",
         "триллер"
+      ]
+    },
+    {
+      "id": 8359916,
+      "ru": "5 сантиметров в секунду",
+      "en": "秒速5センチメートル",
+      "year": "2026",
+      "type": "Фильм",
+      "episodes": "",
+      "status": "Вышел",
+      "studio": "",
+      "rating": 7.9,
+      "poster": "https://image.tmdb.org/t/p/w342/s5MAjk0jjKF2m4SDpwS9c3kgPzy.jpg",
+      "genres": [
+        "драма",
+        "мелодрама"
       ]
     },
     {
@@ -16803,6 +16835,22 @@
       ]
     },
     {
+      "id": 8005092,
+      "ru": "무한도전",
+      "en": "무한도전",
+      "year": "2005",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.591,
+      "poster": "https://image.tmdb.org/t/p/w342/fpXfEfcZu5uDTOKqjwXSGgrL4iY.jpg",
+      "genres": [
+        "Реалити-шоу",
+        "комедия"
+      ]
+    },
+    {
       "id": 8000036,
       "ru": "Медиум",
       "en": "Medium",
@@ -17162,6 +17210,22 @@
         "семейный",
         "фэнтези",
         "приключения"
+      ]
+    },
+    {
+      "id": 8009537,
+      "ru": "Моя семья",
+      "en": "あたしンち",
+      "year": "2002",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 8.4,
+      "poster": "https://image.tmdb.org/t/p/w342/bQCZvbyTJFWt3majCn37ykJBpIf.jpg",
+      "genres": [
+        "мультфильм",
+        "комедия"
       ]
     },
     {
@@ -18368,6 +18432,21 @@
       "genres": [
         "комедия",
         "драма"
+      ]
+    },
+    {
+      "id": 8130990,
+      "ru": "小さな旅",
+      "en": "小さな旅",
+      "year": "1983",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 9.0,
+      "poster": "https://image.tmdb.org/t/p/w342/5j8HLZzU1KY0ceoWvRAmeRUFMuU.jpg",
+      "genres": [
+        "документальный"
       ]
     },
     {
