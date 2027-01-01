@@ -1,5 +1,5 @@
 {
-  "version": 201,
+  "version": 202,
   "movies": [
     {
       "id": 8408207,
@@ -162,6 +162,22 @@
       "genres": [
         "ужасы",
         "комедия"
+      ]
+    },
+    {
+      "id": 8249037,
+      "ru": "The Twin",
+      "en": "The Twin",
+      "year": "2027",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 4.0,
+      "poster": "https://image.tmdb.org/t/p/w342/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg",
+      "genres": [
+        "криминал",
+        "драма"
       ]
     },
     {
@@ -13364,6 +13380,21 @@
       ]
     },
     {
+      "id": 8210178,
+      "ru": "Чёрный снег",
+      "en": "Black Snow",
+      "year": "2023",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.0,
+      "poster": "https://image.tmdb.org/t/p/w342/y6yIXA0G9YTUuX9KtGF9oVou2SB.jpg",
+      "genres": [
+        "криминал"
+      ]
+    },
+    {
       "id": 8220118,
       "ru": "漣蒼士に純潔を捧ぐ",
       "en": "漣蒼士に純潔を捧ぐ",
@@ -14431,6 +14462,22 @@
       ]
     },
     {
+      "id": 8091121,
+      "ru": "Чем ты занят, когда ничем не занят?",
+      "en": "놀면 뭐하니?",
+      "year": "2019",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.2,
+      "poster": "https://image.tmdb.org/t/p/w342/10dL6iCqPIaAoDq1CTBOrOmbsmo.jpg",
+      "genres": [
+        "Реалити-шоу",
+        "комедия"
+      ]
+    },
+    {
       "id": 8090521,
       "ru": "Остров любви. США",
       "en": "Love Island USA",
@@ -15008,6 +15055,22 @@
         "ужасы",
         "триллер",
         "приключения"
+      ]
+    },
+    {
+      "id": 8067384,
+      "ru": "Голиаф",
+      "en": "Goliath",
+      "year": "2016",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.601,
+      "poster": "https://image.tmdb.org/t/p/w342/v03jgltWYcN3S0HBmrONRNhM4Cd.jpg",
+      "genres": [
+        "криминал",
+        "драма"
       ]
     },
     {
@@ -16168,6 +16231,24 @@
       "genres": [
         "драма",
         "НФ и Фэнтези"
+      ]
+    },
+    {
+      "id": 8046195,
+      "ru": "Истории монстров",
+      "en": "化物語",
+      "year": "2009",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 8.1,
+      "poster": "https://image.tmdb.org/t/p/w342/2npN8zqUNgMObw5N3z5mAtJfa4K.jpg",
+      "genres": [
+        "мультфильм",
+        "комедия",
+        "драма",
+        "детектив"
       ]
     },
     {
@@ -18480,6 +18561,26 @@
         "триллер",
         "боевик",
         "криминал"
+      ]
+    },
+    {
+      "id": 8057911,
+      "ru": "Дораэмон",
+      "en": "ドラえもん",
+      "year": "1979",
+      "type": "Сериал",
+      "episodes": "",
+      "status": "Онгоинг",
+      "studio": "",
+      "rating": 7.7,
+      "poster": "https://image.tmdb.org/t/p/w342/a8LwHrfrBRn2nEN9THo1tlpKiDN.jpg",
+      "genres": [
+        "Боевик и Приключения",
+        "мультфильм",
+        "комедия",
+        "НФ и Фэнтези",
+        "Детский",
+        "семейный"
       ]
     },
     {
